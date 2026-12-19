@@ -1,5 +1,6 @@
 {
   "name": "frontend",
+  "home": "https://mhrkac01.github.io/Treviraplast/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,11 +8,14 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy":"npm run build",
+    "deploy":"hg-pages -d dist"
   },
   "dependencies": {
     "@tsparticles/react": "^4.6.0",
     "@tsparticles/slim": "^4.6.0",
+    "gh-pages": "^6.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
