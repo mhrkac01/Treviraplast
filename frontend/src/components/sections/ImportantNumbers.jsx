@@ -31,7 +31,7 @@ export default function ImportantNumbers(){
 
                 <Card icon={icon1} heading="Godine rada i iskustva" text=""/>
                 <Card icon={icon2} heading="Brojni uspješni projekti" text=""/>
-                <Card icon={icon3} heading="Mnogi zadovoljnih klijenti" text=""/>
+                <Card icon={icon3} heading="Mnogi zadovoljni klijenti" text=""/>
                 <Card icon={icon4} heading="Godine pouzdanog poslovanja" text=""/>
                 
 
