@@ -4,31 +4,40 @@ import photo1 from "../../assets/images/WhatsApp Image 2026-12-07 at 21.58.17 (1
 import photo2 from "../../assets/images/billboard.jpg"
 import photo3 from "../../assets/images/restoran 3.jpeg"
 import photo4 from "../../assets/images/sator.jpg"
+import photo5 from "../../assets/images/kamion 2.jpeg"
 
 const servicesData = [
   {
     number: "01",
+    image: photo5,
+    heading: "Cerade za kamione i prikolice",
+    description: "Izrađujemo visokokvalitetne i dugotrajne proizvode, prilagođene specifičnim zahtjevima, namjenama i potrebama naših klijenata.",
+    features: ["Precizna izrada po mjeri", "Visokokvalitetni materijali", "Za sve vrste vozila i prikolica"]
+  },
+
+  {
+    number: "02",
     image: photo1,
     heading: "Cerade, tende i prekrivači",
     description: "Izrada kvalitetnih i izdržljivih proizvoda prilagođenih različitim namjenama i potrebama naših klijenata.",
     features: ["Izrada po mjeri", "Kvalitetni materijali", "Različite dimenzije"]
   },
   {
-    number: "02",
+    number: "03",
     image: photo2,
     heading: "Reklamni materijali",
     description: "Obrada i izrada reklamnih površina uz preciznu izvedbu i pažnju posvećenu svakom detalju.",
     features: ["Reklamni bilbordi", "Reklamni baneri", "Precizna obrada"]
   },
   {
-    number: "03",
+    number: "04",
     image: photo3,
     heading: "Zavjese za terase",
     description: "Praktična rješenja za zaštitu terasa od vjetra, kiše i drugih vremenskih uvjeta.",
     features: ["Izrada po mjeri", "Prozirne folije", "Zaštita od vremenskih uvjeta"]
   },
   {
-    number: "04",
+    number: "05",
     image: photo4,
     heading: "Šatori",
     description: "Izrada funkcionalnih šatora različitih dimenzija za razne namjene.",
