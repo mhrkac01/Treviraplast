@@ -24,10 +24,11 @@ export default function Home() {
     <Helmet>
         <title>Treviraplast | Izrada cerada, tendi i prekrivača</title>
 
-        <meta
-          name="description"
-          content="Treviraplast – profesionalna izrada cerada, tendi, prekrivača za bazene i šatora po mjeri. Kvalitetna izrada prilagođena vašim potrebama."
-        />
+        
+      <meta
+        name="description"
+        content="Treviraplast Posušje – izrada cerada, tendi, šatora i prekrivača po mjeri. Kvalitetna rješenja za dom, terase i poslovne objekte u Posušju i Hercegovini."
+      />
 
         <link
           rel="canonical"
