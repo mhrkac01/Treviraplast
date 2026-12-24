@@ -9,7 +9,7 @@ import photo5 from "../../assets/images/sator.jpg"
 
 export default function OurServices(){  
     return(
-         <div className="mx-auto mb-12 flex max-w-[1600px] flex-col items-center px-4 md:mb-20 md:px-8">
+         <div className="mx-auto mb-12 flex max-w-[1600px] flex-col items-center px-4 md:mb-20 md:px-8 bg-white">
                 <h2 className="mb-5 text-center font-[Sansation] text-3xl font-bold md:text-4xl">Usluge koje pružamo</h2>
                 <div className="mb-8 h-[3px] w-[150px] bg-black md:mb-10"></div>
                 <div className="grid w-full grid-cols-1 justify-items-center gap-10 sm:grid-cols-2 md:gap-12 xl:grid-cols-4 xl:gap-10">
